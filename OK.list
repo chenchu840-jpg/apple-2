@@ -1,3 +1,4 @@
+IP-CIDR,152.136.157.60/32
 DOMAIN,client.relay.crisp.chat
 DOMAIN,gzaegis-1323700071.cos.ap-guangzhou.myqcloud.com
 DOMAIN,image.crisp.chat
@@ -7,4 +8,3 @@ DOMAIN,okoss1.tizlink.net
 DOMAIN,settings.crisp.chat
 DOMAIN,shaegis-1323700071.cos.ap-shanghai.myqcloud.com
 DOMAIN,tuchuang.okokcloud.com
-IP-CIDR,152.136.157.60/32

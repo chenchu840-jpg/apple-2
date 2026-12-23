@@ -1,4 +1,3 @@
-DOMAIN,tw.pool.ntp.org
 IP-ASN,17408,no-resolve
 IP-ASN,17709,no-resolve
 IP-ASN,18182,no-resolve
@@ -12,3 +11,4 @@ IP-ASN,9505,no-resolve
 IP-ASN,9674,no-resolve
 IP-ASN,9919,no-resolve
 IP-ASN,9924,no-resolve
+DOMAIN,tw.pool.ntp.org

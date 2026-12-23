@@ -1,6 +1,3 @@
-DOMAIN,jp.pool.ntp.org
-DOMAIN-SUFFIX,jp
-DOMAIN-SUFFIX,my
 IP-ASN,10010,no-resolve
 IP-ASN,10013,no-resolve
 IP-ASN,17506,no-resolve
@@ -23,3 +20,6 @@ IP-ASN,9371,no-resolve
 IP-ASN,9597,no-resolve
 IP-ASN,9605,no-resolve
 IP-ASN,9824,no-resolve
+DOMAIN,jp.pool.ntp.org
+DOMAIN-SUFFIX,jp
+DOMAIN-SUFFIX,my
