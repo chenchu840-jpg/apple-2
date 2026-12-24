@@ -2,6 +2,8 @@
 
 ## 🔗 所有规则文件的 Raw 链接
 
+[查看 RULE-SET.conf 引用示例](https://github.com/chenchu840-jpg/Shadowrocket-rules/blob/main/RULE-SET.conf)。片段包含两个仓库的策略绑定和优先匹配的例外。沿用已有的订阅地址时，无需重复添加。
+
 ### 📥 直接复制使用
 
 ```
@@ -38,4 +40,4 @@ https://raw.githubusercontent.com/chenchu840-jpg/apple-2/main/proxy.list
 
 ---
 
-**最后更新**: 2026-09-07
+**最后更新**: 2026-12-24

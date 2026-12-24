@@ -8,7 +8,6 @@ IP-ASN,11427,no-resolve
 IP-ASN,11449,no-resolve
 IP-ASN,11643,no-resolve
 IP-ASN,11854,no-resolve
-IP-ASN,11983,no-resolve
 IP-ASN,12076,no-resolve
 IP-ASN,12222,no-resolve
 IP-ASN,1239,no-resolve
@@ -77,7 +76,6 @@ IP-ASN,36459,no-resolve
 IP-ASN,36492,no-resolve
 IP-ASN,36561,no-resolve
 IP-ASN,396982,no-resolve
-IP-ASN,396986,no-resolve
 IP-ASN,400227,no-resolve
 IP-ASN,40027,no-resolve
 IP-ASN,40676,no-resolve
@@ -94,7 +92,6 @@ IP-ASN,54994,no-resolve
 IP-ASN,56,no-resolve
 IP-ASN,56308,no-resolve
 IP-ASN,5650,no-resolve
-IP-ASN,60068,no-resolve
 IP-ASN,6079,no-resolve
 IP-ASN,6128,no-resolve
 IP-ASN,6167,no-resolve
@@ -115,6 +112,11 @@ IP-ASN,749,no-resolve
 IP-ASN,7922,no-resolve
 IP-ASN,8068,no-resolve
 IP-ASN,8069,no-resolve
-IP-ASN,8075,no-resolve
 IP-ASN,9059,no-resolve
 IP-ASN,9468,no-resolve
+DOMAIN,captive.onzoom.com
+DOMAIN,captive2.onzoom.com
+DOMAIN,us05zpns.zoom.us
+DOMAIN-SUFFIX,onzoom.com
+DOMAIN-SUFFIX,zoom.us
+DOMAIN-SUFFIX,www.clientam.com

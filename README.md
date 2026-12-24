@@ -4,11 +4,14 @@ Apple 分地区规则集合，支持多个国家和地区的代理配置。
 
 ## 📋 规则列表
 
+[查看 RULE-SET.conf 引用示例](https://github.com/chenchu840-jpg/Shadowrocket-rules/blob/main/RULE-SET.conf)。片段包含两个仓库的策略绑定和优先匹配的例外。沿用已有的订阅地址时，无需重复添加。
+
 ### 🚀 推荐使用 CDN 加速版本（速度快且稳定）
 
 | 地区 | 规则文件 | CDN 链接 | 原始链接 |
 |------|--------|--------|--------|
 | 🌐 **直连** | DIRECT.list | https://cdn.jsdelivr.net/gh/chenchu840-jpg/apple-2@main/DIRECT.list | [GitHub](https://raw.githubusercontent.com/chenchu840-jpg/apple-2/main/DIRECT.list) |
+| 🚫 **拒绝** | REJECT.list | https://cdn.jsdelivr.net/gh/chenchu840-jpg/apple-2@main/REJECT.list | [GitHub](https://raw.githubusercontent.com/chenchu840-jpg/apple-2/main/REJECT.list) |
 | 🇭🇰 **香港** | HK.list | https://cdn.jsdelivr.net/gh/chenchu840-jpg/apple-2@main/HK.list | [GitHub](https://raw.githubusercontent.com/chenchu840-jpg/apple-2/main/HK.list) |
 | 🇭🇰 **香港增强** | HKA.list | https://cdn.jsdelivr.net/gh/chenchu840-jpg/apple-2@main/HKA.list | [GitHub](https://raw.githubusercontent.com/chenchu840-jpg/apple-2/main/HKA.list) |
 | 🇯🇵 **日本** | JP.list | https://cdn.jsdelivr.net/gh/chenchu840-jpg/apple-2@main/JP.list | [GitHub](https://raw.githubusercontent.com/chenchu840-jpg/apple-2/main/JP.list) |
@@ -61,4 +64,4 @@ Apple 分地区规则集合，支持多个国家和地区的代理配置。
 
 ---
 
-**最后更新**: 2026-09-05
+**最后更新**: 2026-12-24
